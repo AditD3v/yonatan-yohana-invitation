@@ -361,16 +361,6 @@ export default function MediaSection({
                             }`}
                         style={overlayStyle}
                     >
-                        <div className="event-reception">
-                            <strong>
-                                Wedding Reception
-                            </strong>
-
-                            <span>
-                                {wedding.event.reception.time}
-                            </span>
-                        </div>
-
                         <Countdown />
 
                         {wedding.dressCode.enabled && (

@@ -165,25 +165,22 @@ export const wedding = {
     music: {
         enabled: true,
 
-        src: "/assets/audio/Youre_Still_The_One.mp3",
+        src: "/assets/audio/muara-adera.mp3",
 
-        title: "You're Still The One",
+        title: "Muara Adera",
 
         volume: 0.7,
 
         // Mulai dari menit 00:25
-        startAt: 25,
+        startAt: 156,
 
         loop: true,
     },
 
     /* =====================================
-       WEDDING EVENT
+    WEDDING EVENT
 
-       Property akad tetap dipertahankan
-       untuk kompatibilitas master template.
-       Label yang ditampilkan adalah
-       Holy Matrimony.
+    Holy Matrimony Only
     ===================================== */
 
     event: {
@@ -196,21 +193,6 @@ export const wedding = {
 
             venue:
                 "GBI Musi Palem Indah - Ruang Bethany",
-
-            address:
-                "Jl. MP. Mangkunegara, Komp. Musi Palem Indah No. 1, 8 Ilir, Kec. Ilir Timur II, Kota Palembang, Sumatera Selatan.",
-
-            mapsUrl,
-        },
-
-        reception: {
-            title: "Wedding Reception",
-
-            date: "Sabtu, 19 Desember 2026",
-
-            time: "12.00 WIB",
-
-            venue: "GBI MPI Palembang",
 
             address:
                 "Jl. MP. Mangkunegara, Komp. Musi Palem Indah No. 1, 8 Ilir, Kec. Ilir Timur II, Kota Palembang, Sumatera Selatan.",
